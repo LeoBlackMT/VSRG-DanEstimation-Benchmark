@@ -41,7 +41,7 @@ These directories are the result of extracting `samples.7z`; inside are the `.os
 
 ## samples.7z (beatmap archive)
 
-`samples.7z` is the source of the test beatmaps. The archive contains `.osu` beatmaps grouped by key type, and the grouping matches the `pattern` field of `data.csv` one-to-one (course / jack / ln / speed / stamina / tech).
+`samples.7z` is the source of the test beatmaps. The archive contains `.osu` beatmaps grouped by key type, and the grouping matches the `pattern` field of `data.csv` one-to-one (course / jack / ln / speed / stamina / tech / unsigned).
 
 ### Download and use
 
@@ -67,6 +67,7 @@ The directory structure inside `samples.7z` matches the extraction target exactl
 | `samples/speed/` | speed |
 | `samples/stamina/` | stamina |
 | `samples/tech/` | tech |
+| `samples/unsigned/` | unsigned |
 
 ### Typical workflow
 

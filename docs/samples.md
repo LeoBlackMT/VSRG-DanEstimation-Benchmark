@@ -39,7 +39,7 @@
 
 ## samples.7z（谱面压缩包）
 
-`samples.7z` 是测试谱面的来源。压缩包内是按键型分类的 `.osu` 谱面，分类方式与 `data.csv` 的 `pattern` 字段一一对应（course / jack / ln / speed / stamina / tech）。
+`samples.7z` 是测试谱面的来源。压缩包内是按键型分类的 `.osu` 谱面，分类方式与 `data.csv` 的 `pattern` 字段一一对应（course / jack / ln / speed / stamina / tech / unsigned）。
 
 ### 下载与使用
 
@@ -50,7 +50,7 @@
 7z x samples.7z -osamples
 ```
 
-- 解压后得到 `samples/course/`、`samples/jack/`、`samples/ln/`、`samples/speed/`、`samples/stamina/`、`samples/tech/` 六个目录，不会污染 git 状态。
+- 解压后得到 `samples/course/`、`samples/jack/`、`samples/ln/`、`samples/speed/`、`samples/stamina/`、`samples/tech/`、`samples/unsigned/` 七个目录，不会污染 git 状态。
 - 也可以只解压需要的按键型子目录，runner 部分分类。
 
 ### 压缩包内分类与目录的对应关系
@@ -65,6 +65,7 @@
 | `samples/speed/` | speed |
 | `samples/stamina/` | stamina |
 | `samples/tech/` | tech |
+| `samples/unsigned/` | unsigned |
 
 ### 典型使用流程
 
