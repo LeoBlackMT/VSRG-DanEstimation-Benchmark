@@ -126,7 +126,7 @@ bid,name,pattern,subPattern,expected,got,delta,deltaAbs
 
 谱面的主分类，决定它属于哪种按键型 benchmark。
 runner 依据该字段从分类的目录中找到对应的谱面，也用于按分类统计结果。
-目前的所有主键型为：`course`（段位）、`jack`（叠）、`ln`（面条）、`speed`（乱）、`stamina`（切/耐力）、`tech`（技）
+目前的所有主键型为：`course`（段位）、`jack`（叠）、`ln`（面条）、`speed`（乱）、`stamina`（切/耐力）、`tech`（技）、`unsigned`（未分类新手单曲）
 
 ### subPattern —— 子分类
 
@@ -137,12 +137,12 @@ runner 依据该字段从分类的目录中找到对应的谱面，也用于按�
 
 | 主键型 (`pattern`) | 子键型 (`subPattern`) |
 | :--- | :--- |
-| `course` | `rc course` |
+| `course` | `rc course`, `jack course`, `speed course` |
 | `jack` | `anchor chordjack`, `dense chordjack`, `high chordjack`, `mid chordjack`, `low chordjack` |
-| `ln` | `density`, `hybrid`, `inverse`, `release`, `speed`, `tech` |
+| `ln` | `density`, `hybrid`, `inverse`, `ln course`, `release`, `speed`, `tech` |
 | `speed` | `high stream`, `mid stream`, `low stream`, `staircase` |
 | `stamina` | `dense handstream`, `light handstream`, `dense jumpstream`, `light jumpstream` |
-| `tech` | `stream tech`, `jack tech`, `jacky tech`, `mix tech` |
+| `tech` | `stream tech`, `jack tech`, `mix tech` |
 | *(通用)* | `Unsigned` |
 
 - 未设置子分类的行，该字段为字面量 `Unsigned`。
