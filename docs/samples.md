@@ -137,7 +137,7 @@ runner 依据该字段从分类的目录中找到对应的谱面，也用于按�
 
 | 主键型 (`pattern`) | 子键型 (`subPattern`) |
 | :--- | :--- |
-| `course` | `rc course`, `jack course`, `speed course` |
+| `course` | `rc course`, `jack course` |
 | `jack` | `anchor chordjack`, `dense chordjack`, `high chordjack`, `mid chordjack`, `low chordjack` |
 | `ln` | `density`, `hybrid`, `inverse`, `ln course`, `release`, `speed`, `tech` |
 | `speed` | `high stream`, `mid stream`, `low stream`, `staircase` |

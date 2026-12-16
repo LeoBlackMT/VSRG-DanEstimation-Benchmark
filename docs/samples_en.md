@@ -138,7 +138,7 @@ All currently used sub-patterns are summarized in the table below:
 
 | Main Pattern | Sub-Patterns |
 | :--- | :--- |
-| `course` | `rc course`, `jack course`, `speed course` |
+| `course` | `rc course`, `jack course` |
 | `jack` | `anchor chordjack`, `dense chordjack`, `high chordjack`, `mid chordjack`, `low chordjack` |
 | `ln` | `density`, `hybrid`, `inverse`, `ln course`, `release`, `speed`, `tech` |
 | `speed` | `high stream`, `mid stream`, `low stream`, `staircase` |
