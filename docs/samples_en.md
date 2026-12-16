@@ -41,7 +41,7 @@ These directories are the result of extracting `samples.7z`; inside are the `.os
 
 ## samples.7z (beatmap archive)
 
-`samples.7z` is the source of the test beatmaps. The archive contains `.osu` beatmaps grouped by key type, and the grouping matches the `pattern` field of `data.csv` one-to-one (course / jack / ln / speed / stamina / tech).
+`samples.7z` is the source of the test beatmaps. The archive contains `.osu` beatmaps grouped by key type, and the grouping matches the `pattern` field of `data.csv` one-to-one (course / jack / ln / speed / stamina / tech / unsigned).
 
 ### Download and use
 
@@ -67,6 +67,7 @@ The directory structure inside `samples.7z` matches the extraction target exactl
 | `samples/speed/` | speed |
 | `samples/stamina/` | stamina |
 | `samples/tech/` | tech |
+| `samples/unsigned/` | unsigned |
 
 ### Typical workflow
 
@@ -126,7 +127,7 @@ The beatmap's display name, used to identify which beatmap a result row refers t
 
 The beatmap's main classification, deciding which key-type benchmark it belongs to.
 The runner uses this field to locate the corresponding beatmap in the categorized directories, and it is also used to aggregate statistics by classification.
-All current main key types are: `course` (Dan course), `jack` (chordjack), `ln` (long notes / hold notes), `speed` (streams), `stamina` (jumpstream/handstream endurance), and `tech` (technical).
+All current main key types are: `course` (Dan course), `jack` (chordjack), `ln` (long notes / hold notes), `speed` (streams), `stamina` (jumpstream/handstream endurance), `tech` (technical), and `unsigned` (unclassified beginner-tier singles).
 
 ### subPattern - sub-classification
 
@@ -137,12 +138,12 @@ All currently used sub-patterns are summarized in the table below:
 
 | Main Pattern | Sub-Patterns |
 | :--- | :--- |
-| `course` | `rc course` |
+| `course` | `rc course`, `jack course` |
 | `jack` | `anchor chordjack`, `dense chordjack`, `high chordjack`, `mid chordjack`, `low chordjack` |
-| `ln` | `density`, `hybrid`, `inverse`, `release`, `speed`, `tech` |
+| `ln` | `density`, `hybrid`, `inverse`, `ln course`, `release`, `speed`, `tech` |
 | `speed` | `high stream`, `mid stream`, `low stream`, `staircase` |
 | `stamina` | `dense handstream`, `light handstream`, `dense jumpstream`, `light jumpstream` |
-| `tech` | `stream tech`, `jack tech`, `jacky tech`, `mix tech` |
+| `tech` | `stream tech`, `jack tech`, `mix tech` |
 | *(Common)* | `Unsigned` |
 
 - Rows without a sub-classification have the literal `Unsigned` in this field.

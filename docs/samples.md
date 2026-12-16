@@ -39,7 +39,7 @@
 
 ## samples.7z（谱面压缩包）
 
-`samples.7z` 是测试谱面的来源。压缩包内是按键型分类的 `.osu` 谱面，分类方式与 `data.csv` 的 `pattern` 字段一一对应（course / jack / ln / speed / stamina / tech）。
+`samples.7z` 是测试谱面的来源。压缩包内是按键型分类的 `.osu` 谱面，分类方式与 `data.csv` 的 `pattern` 字段一一对应（course / jack / ln / speed / stamina / tech / unsigned）。
 
 ### 下载与使用
 
@@ -50,7 +50,7 @@
 7z x samples.7z -osamples
 ```
 
-- 解压后得到 `samples/course/`、`samples/jack/`、`samples/ln/`、`samples/speed/`、`samples/stamina/`、`samples/tech/` 六个目录，不会污染 git 状态。
+- 解压后得到 `samples/course/`、`samples/jack/`、`samples/ln/`、`samples/speed/`、`samples/stamina/`、`samples/tech/`、`samples/unsigned/` 七个目录，不会污染 git 状态。
 - 也可以只解压需要的按键型子目录，runner 部分分类。
 
 ### 压缩包内分类与目录的对应关系
@@ -65,6 +65,7 @@
 | `samples/speed/` | speed |
 | `samples/stamina/` | stamina |
 | `samples/tech/` | tech |
+| `samples/unsigned/` | unsigned |
 
 ### 典型使用流程
 
@@ -125,7 +126,7 @@ bid,name,pattern,subPattern,expected,got,delta,deltaAbs
 
 谱面的主分类，决定它属于哪种按键型 benchmark。
 runner 依据该字段从分类的目录中找到对应的谱面，也用于按分类统计结果。
-目前的所有主键型为：`course`（段位）、`jack`（叠）、`ln`（面条）、`speed`（乱）、`stamina`（切/耐力）、`tech`（技）
+目前的所有主键型为：`course`（段位）、`jack`（叠）、`ln`（面条）、`speed`（乱）、`stamina`（切/耐力）、`tech`（技）、`unsigned`（未分类新手单曲）
 
 ### subPattern —— 子分类
 
@@ -136,12 +137,12 @@ runner 依据该字段从分类的目录中找到对应的谱面，也用于按�
 
 | 主键型 (`pattern`) | 子键型 (`subPattern`) |
 | :--- | :--- |
-| `course` | `rc course` |
+| `course` | `rc course`, `jack course` |
 | `jack` | `anchor chordjack`, `dense chordjack`, `high chordjack`, `mid chordjack`, `low chordjack` |
-| `ln` | `density`, `hybrid`, `inverse`, `release`, `speed`, `tech` |
+| `ln` | `density`, `hybrid`, `inverse`, `ln course`, `release`, `speed`, `tech` |
 | `speed` | `high stream`, `mid stream`, `low stream`, `staircase` |
 | `stamina` | `dense handstream`, `light handstream`, `dense jumpstream`, `light jumpstream` |
-| `tech` | `stream tech`, `jack tech`, `jacky tech`, `mix tech` |
+| `tech` | `stream tech`, `jack tech`, `mix tech` |
 | *(通用)* | `Unsigned` |
 
 - 未设置子分类的行，该字段为字面量 `Unsigned`。
