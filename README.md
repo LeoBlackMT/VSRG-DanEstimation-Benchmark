@@ -38,6 +38,7 @@
 - **[P1h](https://github.com/sky2002/osu-star-web)** `v1.0` by sky2002：基于动作级微型 Transformer + Student-t 击打误差概率积分 + 22 项宏观特征 HistGBDT 树校准的 4K 难度与段位估计器。
 - **[Koishi](https://github.com/AquaStoneLZS/Koishi)** `v5.1` by AquaStoneLZS：4K RC 谱面难度计算模型。
 - **[XDC1](https://github.com/TheBagelOfMan/xdc1)** `v1.0` by TheBagelOfMan：从零构建的 4K 单手模型。每只手的压力由手指、手腕与抖动三种技术混合而成，并计入长条代价与体力消耗。最终难度为在整张谱面上打出 98% 所需的实力。支持 4K RC/LN，范围为 Alpha 至 Theta。基于本基准 Alpha 至 Theta 的 RC 谱面调校，在该区间 MAE 为 0.173（RC，期望值 10.5 至 18.5，不含 course）。由于体力模型，会高估段位课程（course）谱面。
+- **[Dual](https://github.com/yizhidalinx/VSRG-DanEstimation-Benchmark/blob/c04e65cc0f48dd7b7f109ce9d48f30320852a9da/Dual-1.0.md)** `v1.0` by yizhidalinx — 支持 4K RC 和 LN。按音符与长条结构自动分流，分别校准时长、课程和节奏稳定性。RC 使用的 ISOR 4 树模型训练集与本版基准重叠 1,262 张谱面，主线分数包含样本内结果。
 
 ## 仓库结构
 
