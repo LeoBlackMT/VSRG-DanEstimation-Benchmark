@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-11-27T02:29:00.000Z",
+  "generatedAt": "2026-12-20T10:31:45.342Z",
   "algorithms": [
     "Azusa",
     "Companella",
     "Daniel",
+    "Dual",
     "ISOR",
     "Koishi",
     "Mixed",
@@ -33,6 +34,13 @@
       "sizeBytes": 113866,
       "modifiedAt": "2026-11-27T02:29:00.000Z",
       "source": "https://github.com/TheBagelOfMan/Daniel"
+    },
+    {
+      "fileName": "Dual.csv",
+      "algorithm": "Dual",
+      "sizeBytes": 112526,
+      "modifiedAt": "2026-12-20T10:31:45.342Z",
+      "source": "https://github.com/yizhidalinx/VSRG-DanEstimation-Benchmark/blob/c04e65cc0f48dd7b7f109ce9d48f30320852a9da/Dual-1.0.md"
     },
     {
       "fileName": "ISOR.csv",
